@@ -1,0 +1,13 @@
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset: too big for GitHub (over 100 MB). Get it with Code/download_patchdb.py
+Code/data/patchdb.jsonl
+
+# OneDrive / Windows / Office junk
+desktop.ini
+Thumbs.db
+~$*

@@ -1,0 +1,7 @@
+{
+ "1_mixed_A.jsonl": "Random commits from the test period (40 commits, 19 security fixes)",
+ "2_mixed_B.jsonl": "Another random draw, no overlap with set 1 (40 commits, 15 security fixes)",
+ "3_silent_messages.jsonl": "Messages without a security keyword, half security fixes (40 commits, 20 security fixes)",
+ "4_large_commits.jsonl": "Commits with 8 or more hunks (40 commits, 14 security fixes)",
+ "5_one_project.jsonl": "Commits from one project: torvalds/linux (40 commits, 18 security fixes)"
+}

@@ -1,0 +1,9 @@
+{
+  "n": 5000,
+  "pos_rate": 0.3354,
+  "repos": 40,
+  "median_hunks": 3.0,
+  "pct_large": 0.1752,
+  "pct_sec_with_kw": 0.3446630888491354,
+  "pct_nonsec_with_kw": 0.06379777309659945
+}

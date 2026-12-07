@@ -1,0 +1,10 @@
+,training period,test period,test minus training
+commits,27432.0,6859.0,-20573.0
+security fixes (%),29.41,46.39,16.98
+NVD-based patches (%),0.0,0.0,0.0
+fixes with security keyword (%),45.59,52.04,6.45
+other commits with security keyword (%),7.86,9.06,1.19
+fixes with CVE/CWE id in message (%),5.17,9.87,4.7
+other commits with CVE/CWE id (%),0.0,0.0,0.0
+"large commits, 8+ hunks (%)",8.54,8.79,0.25
+median message length (words),24.0,35.0,11.0

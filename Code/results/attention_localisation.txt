@@ -1,0 +1,1 @@
+attention top-1 hit rate on positive test commits: 0.844 (random choice would give 0.507; n=1035)
