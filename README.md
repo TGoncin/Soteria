@@ -1,4 +1,4 @@
-# Soteria: Hunk-Level Multiple-Instance Learning for Security-Fix Commit Detection
+# Hunk-Level Multiple-Instance Learning for Security-Fix Commit Detection
 
 **ENSE 412 – Machine Learning · University of Regina · December 2026**
 Tom Goncin · Mathias Guterres Bergmann
